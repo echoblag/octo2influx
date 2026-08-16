@@ -1,4 +1,4 @@
-FROM dhi.io/python:3.14-debian as BUILDER
+FROM dhi.io/python:3.14-debian as builder
 
 LABEL maintainer="Blag Ivanov <88674890+echoblag@users.noreply.github.com>"
 
@@ -16,9 +16,9 @@ FROM dhi.io/python:3.14-debian
 
 WORKDIR /usr/src/app
 
-COPY --from=BUILDER /usr/src/app /usr/src/app
+COPY --from=builder /usr/src/app /usr/src/app
 
-RUN #chown 9923:9923 /usr/src/app/*
+#RUN chown 9923:9923 /usr/src/app/*
 
 #USER octo2influx
 
