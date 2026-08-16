@@ -2,6 +2,9 @@ FROM dhi.io/python:3.14-debian AS builder
 
 LABEL maintainer="Blag Ivanov <88674890+echoblag@users.noreply.github.com>"
 
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
 WORKDIR /usr/src/app
 
 #RUN useradd -u 9923 octo2influx --create-home
