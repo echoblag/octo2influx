@@ -1,4 +1,4 @@
-FROM dhi.io/python:3.14-debian as builder
+FROM dhi.io/python:3.14-debian AS builder
 
 LABEL maintainer="Blag Ivanov <88674890+echoblag@users.noreply.github.com>"
 
