@@ -10,7 +10,8 @@ COPY requirements.txt ./
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY octo2influx.py loop.sh ./
+COPY octo2influx.py ./
+COPY loop.sh ./
 
 FROM dhi.io/python:3.14-debian
 
